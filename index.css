@@ -1,0 +1,611 @@
+*{
+    box-sizing: border-box;
+    
+}
+
+body{
+    border: 1px solid gray;
+    border-radius: 15px;
+    scroll-behavior: smooth;/* rend le survol fluide*/
+    font-family: 'Segoe UI', Arial, sans-serif;
+     background-color: #f8fafc;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    background-color:  rgb(51, 51, 134);
+    
+}
+
+nav a{
+    text-decoration: none;
+    color:white;
+}
+#acceuil a{
+    text-decoration: none;
+    color: black;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+.tete{
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    align-items: baseline;
+    color: white;
+}
+
+.initiale{
+    font-size: 40px;
+    font-weight: bold;
+    
+}
+
+#acceuil{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    gap: 60px;
+    /*background-color: rgb(87, 87, 189);*/
+}
+
+.intro*{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+.intro h1, .intro h2, .intro strong{
+    margin: 0;
+}
+.pdp{
+    width: 250px;
+    height: 300px;
+    object-fit: cover;/* évite que la photo soit déformée*/
+    /*border-radius: 50px;*/
+}
+
+.bouton{
+    display: flex;
+    gap: 20px;
+}
+
+.btn1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 10px;
+    background-color:rgb(51, 51, 134);
+}
+.btn1 span{
+    color: white;
+}
+
+.btn2{
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 10px;
+}
+h2{
+    /*color: rgb(42, 42, 141);*/
+    color: #1b467e;
+    margin: 0;
+    margin-bottom: 35px;
+}
+#apropos{
+    /*margin: 30px;*/
+    padding: 60px;
+    margin: 0;
+    padding-bottom: 0;
+}
+.article1{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.hobby li{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /*gap: 20px;*/
+}
+.hobby span{
+    border: 1px solid #bfdbfe;
+    padding: 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+.card{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    
+}
+.card h3{
+    text-decoration: underline;
+}
+.card p{
+    line-height: 1.6;
+}
+
+#parcours{
+    padding: 60px;
+}
+.article2{
+    display: flex;
+    justify-content: space-between;
+    /*align-items: flex-start;*/
+    gap: 50px;
+    
+}
+.pargau{
+    flex: 1;
+}
+.anaty{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    border-left: 2px solid #1b467e;
+    gap: 15px;
+    
+}
+.anatiny{
+    position: relative;
+    
+}
+.anatiny h4{
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+.anatiny::before{
+    content: "";/*création d'une boite vide*/
+    position: absolute;
+    left: -25px;
+    top: 4px;
+    width: 7px;
+    height: 7px;
+    background-color:#1b467e;/*couleur du rond bleu*/
+    border-radius: 50%;/*transforme le carrée en rond parfait*/
+    box-shadow: 0 0 0 4px #1b467e;
+    
+}
+.anatiny p{
+    margin: 4px;
+    padding-left: 10px;
+}
+
+#competence{
+    padding: 60px;
+   
+}
+.article3{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.comptech{
+    flex: 1;
+}
+
+.compdroite{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 30px;
+}
+.comptech h3{
+    font-size: 1.2rem;
+    color: #0f172a;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.skill{
+    margin-bottom: 18px;
+}
+
+.skill-info{
+    display: flex;
+    justify-content: space-between;
+    color: #1e293b;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.progress-bar{
+    width: 100%;
+    height: 10px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.progress-fill{
+    width: 0;/*vide au départ avant le défilement */
+    height: 100%;
+    /*width: var(--niveau);*/
+    background-color: #1b467e;
+    border-radius: 10px;
+
+}
+.progress-fill.anime{
+    animation: rempliBarre 2.5s ease-out forwards;
+}
+@keyframes rempliBarre{
+    from { width: 0; }
+    to { width: var(--niveau); }
+}
+.softskill{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.softcard{
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 10px;
+    
+}
+.softskill span:hover,
+.softskill2 span:hover{
+    transform: translateY(-20%);
+}
+.langliste{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #ffffff;
+    padding:  30px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    max-width: 340px;
+    
+}
+.langanaty{
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 8px;
+}
+.langanaty span{
+    color: #334155;
+
+}
+.softskill2{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+    text-align: center;
+}
+
+#projets{
+    padding: 60px;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+.projet-card{
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    padding: 50px;
+}
+.contenu{
+    display: flex;
+    
+    align-items: center;
+    gap: 40px;
+}
+.description{
+    flex: 1.2;
+}
+video{
+    width: 200px;
+    height: 400px;
+    margin-right: 0;
+    border-radius: 10px;
+}
+
+.porjet-card h3{
+    color: #1b467e;
+}
+.video{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.badge{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #e0ebff;
+    color: #1d4ed8;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 10px;
+    border-radius: 50px;
+    border: 1px solid #bfdbfe;
+    margin-bottom: 12px;
+}
+.badge svg{
+    flex-shrink: 0;
+}
+.badge2{
+    background-color: #e0ebff;
+    color: #1d4ed8;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 10px;
+    border-radius: 50px;
+    border: 1px solid #bfdbfe;
+    margin-bottom: 12px;
+}
+#contact{
+    padding: 60px;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+.email{
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+}
+.contact-icon{
+    width: 20px;
+    height: 20px;
+    color: #4f7396;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+.introcont{
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    text-align: center;
+}
+.introcont h2{
+    margin: 0;
+}
+.introcont p{
+    color: #3b506b;
+    font-size: 1rem;
+    margin: 0;
+}
+.article4{
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 24px;
+}
+.cardcont{
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    margin-left: 80px;
+}
+.info-list{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.info-text{
+    display: flex;
+    flex-direction: column;
+    
+}
+.last{
+    font-size: 0.9rem;
+    color: #64748b;
+}
+.info-text a{
+    text-decoration: none;
+    color: #0f172a;
+    font-weight: 500;
+    font-size: 1rem;
+}
+.info-text a:hover{
+    color: #1d5bbf;
+}
+.CV-action a{
+    text-decoration: none;
+    color: #2d4b8f;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    margin-left: 50px;
+    margin-top: 20px;
+    background-color: white;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(51, 51, 134);
+}
+.btn-top{
+    position: absolute;
+    right: 40px;
+    display: inline-block;
+    background-color: #ffffff;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 10px;
+    border-radius: 6px;
+    transition: background-color 0.2s, transform 0.2s;
+
+}
+.btn-top:hover{
+    background-color: #e2e8f0;
+    transform: translateY(-25%);
+}
+.top{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.bottom{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #e2e8f0;
+    padding: 20px;
+}
+.top nav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.bottom p{
+    margin: 0;
+    color: #ffffff;
+}
+.bottom a{
+    color: #ffffff;
+    text-decoration: none;
+}
+.btn-theme{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: transparent;
+    border: 1px solid currentColor;
+    color: /*inherit*/white;
+    padding: 6px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+.btn-theme:hover{
+    transform: translateY(-15%);
+}
+body.dark-mode{
+    background-color: #0f172a;
+    color: #f1f5f9;
+}
+body.dark-mode .cardcont,
+body.dark-mode .projet-card,
+body.dark-mode .softcard,
+body.dark-mode .langliste,
+body.dark-mode .CV-action a,
+body.dark-mode .last,
+body.dark-mode .langanaty span,
+body.dark-mode .bouton a,
+body.dark-mode .skill-info,
+body.dark-mode section{
+    background-color: #1e293b;
+    color: #f1f5f9;
+    border-color: #334155;
+}
+body.dark-mode{
+    color: #60a5fa;
+}
+
+html, body{
+    max-width: 100%;
+    overflow-x: hidden;
+}
+img, svg{
+    max-width: 100%;
+    height: auto;
+}
+@media(max-width: 768px){
+    header{
+        flex-direction: column;
+        justify-content: center;
+        padding: 16px;
+    }
+    #acceuil{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: 40px;
+        gap: 20px;
+    }
+
+    #acceuil h1{
+        font-size: 1.75rem ;
+        word-wrap: break-word;
+    }
+    #acceuil h2{
+        font-size: 1.45rem;
+    }
+    header nav{
+        flex-wrap: wrap ;
+        justify-content: center;
+        gap: 10px ;
+    }
+    .bouton{
+        display: flex;
+        /*flex-direction: column;*/
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+    section{
+        padding: 40px;
+    }
+    .article1,.article2, .article3, .article4{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        gap: 20px;
+    }
+    .card, .pargau, .comptech, .cardcont{
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .softskill >*, .softskill2 >*, .langliste >*{
+        width: auto !important;
+        max-width: none !important;
+        flex: 0 1 auto !important;
+        gap: 10px;
+    }
+    .projet-card, .contenu{
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        padding: 16px;
+        box-sizing: border-box;
+    }
+    .video video{
+        width: 100%;
+        border-radius: 8px;
+    }
+    footer .top nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 10px;
+    }
+    footer .bottom{
+        padding: 15px;
+        text-align: center;
+    }
+
+}
